@@ -1,0 +1,12 @@
+{
+  "name": "dashboard-vendedores-root",
+  "private": true,
+  "scripts": {
+    "dev": "cd dashboard-app && npm run dev",
+    "build": "cd dashboard-app && npm run build",
+    "start": "cd dashboard-app && npm run start"
+  },
+  "dependencies": {
+    "supabase": "^2.76.3"
+  }
+}

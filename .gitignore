@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Env (nunca commitar secrets)
+.env
+.env.local
+.env*.local
+
+# Next / build
+.next/
+out/
+build/
+
+# Lockfile da raiz (removido para evitar conflito com dashboard-app; manter .bak fora do repo)
+package-lock.json.bak
+
+# Misc
+.DS_Store
+*.pem
+.vercel/
+
+# Debug
+*.log
+.cursor/
